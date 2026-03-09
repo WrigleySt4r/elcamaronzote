@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El camaronzote</title>
+    <link rel="stylesheet" href="ASSETS/css/bootstrap.min.css">
+</head>
+<body>
+    <!--MAPA DE NAVEGACION O MENU-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+          <a class="navbar-brand" href="#"> El camaronzote</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="reservas.html">Reservas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contacto.html">Contacto</a>
+              </li>
+              </ul>
+          </div>
+        </div>
+    </nav>
+<body>
+    <div class="container">
+        <h1 class="text-center"> Reservación </h1>
+        <form action="">
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre:</label>
+                <input type="text" name="" placeholder="Ej: Susana Ramírez" class="form-control" id="nombre">
+            </div>
+            <div class="mb-3">
+                <label for="correo" class="form-label">E-mail:</label>
+                <input type="email" name="" placeholder="Ej: tucorreo@gmai.com" class="form-control" id="correo">
+            </div>
+            <div>
+                <label for="fecha" class="form-label">Fecha</label>
+                <input type="date" name="" class="form-control" id="fecha">
+            </div>
+            <div>
+                <label for="hora" class="form-label">Hora</label>
+                <input type="time" name="" class="form-control" id="hora">
+            </div>
+            <div>
+                <label for="personas" class="form-label">Número de personas</label>
+                <br>
+                <select name="" id="personas">
+                    <option value="" disabled selected>Selecciona una opción...</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5+">5+</option>
+                </select>
+            </div>
+            <div>
+                <button class="btn btn-success mt-3" onclick="reservar()">Reservar</button>
+            </div>
+
+        </form>
+    </div>
+</body>
+
+<script src="ASSETS/js/bootstrap.bundle.min.js"></script>
+<script src="ASSETS/js/appreserva.js"></script>
+
+
+</html>

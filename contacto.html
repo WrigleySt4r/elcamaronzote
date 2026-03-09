@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El camaronzote-contacto</title>
+    <link rel="stylesheet" href="ASSETS/css/bootstrap.min.css">
+</head>
+<body>
+    <!--MAPA DE NAVEGACION O MENU-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+          <a class="navbar-brand" href="#"> El camaronzote</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contacto.html">Contacto</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="reservas.html">reservas</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+    <div class="container">
+        <h1 class="text-center"> Contactenos</h1>
+        <form action="">
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre:</label>
+                <input type="text" name="" class="form-control" id="nombre">
+            </div>
+            <div class="mb-3">
+                <label for="correo" class="form-label">E-mail:</label>
+                <input type="email" name="" class="form-control" id="correo">
+            </div>
+            <div>
+                <label for="mensaje" class="form-label" id="mensaje">Mensaje</label>
+                <textarea name="" id="" class="form-control rows='4'"></textarea>
+            </div>
+            <div>
+                <button class="btn btn-success mt-3" onclick="contactar()">Enviar</button>
+            </div>
+
+        </form>
+    </div>
+
+         <script src="ASSETS/js/bootstrap.bundle.min.js"></script>
+         <script src="ASSETS/js/appcontactar.js"></script>
+</body>
+</html>
